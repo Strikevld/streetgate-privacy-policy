@@ -20,8 +20,8 @@
     p,li{font-size:1rem}
     .meta{color:var(--muted)}
     .langbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 20px 0}
-    .langbar button{border:1px solid var(--border);background:var(--card);padding:8px 12px;border-radius:999px;cursor:pointer}
-    .langbar button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px rgba(14,165,233,.15)}
+    .langbar button{border:1px solid var(--border);background:var(--card);padding:8px 12px;border-radius:999px;cursor:pointer;color:#ff0000}
+    .langbar button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px rgba(14,165,233,.15);color:#ff0000}
     .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
     a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
     nav.local{margin:8px 0 16px 0} nav.local a{margin-right:12px;font-size:.95rem}
@@ -37,9 +37,7 @@
       .container{max-width:none;margin:0;padding:0}
       nav.local{display:none}
     }
-      .langbar button{ color:#ff0000 !important; }
-    .langbar button[aria-pressed="true"]{ color:#ff0000 !important; }
-</style>
+  </style>
 </head>
 <body>
   <div class="container">
@@ -76,15 +74,16 @@
       <section id="en-general">
         <h2>1. General</h2>
         <p>The “Street Gate” app works entirely offline, has <strong>no Internet access</strong>, and <strong>does not collect, store, or share</strong> any personal data.</p>
-        <p>The app is designed to work with an <strong>ESP32‑based controller</strong>. A link to the controller’s firmware sketch is provided directly inside the app. If you follow that link, it will be opened by your device’s web browser; we do not control or collect anything on that website.</p>
+        <p>The app is designed to work with an <strong>ESP32-based controller</strong>. A link to the controller’s firmware sketch is provided directly inside the app. If you follow that link, it will be opened by your device’s web browser; we do not control or collect anything on that website.</p>
         <p>The app interface is available in <strong>English</strong>, <strong>Russian</strong>, and <strong>Turkish</strong>.</p>
+        <p>The app includes an external link to <a href="https://nowpayments.io" target="_blank" rel="noopener noreferrer">nowpayments.io</a> for voluntary donations. All operations and any data after you follow this link are governed by that website’s privacy policy.</p>
       </section>
 
       <section id="en-data">
         <h2>2. Data Collection &amp; Use</h2>
         <ul>
           <li>We <strong>do not collect</strong> any personal data (such as names, emails, phone numbers, or identifiers).</li>
-          <li>We <strong>do not use</strong> analytics, tracking, advertising IDs, cookies, or third‑party crash reporting.</li>
+          <li>We <strong>do not use</strong> analytics, tracking, advertising IDs, cookies, or third-party crash reporting.</li>
           <li>We <strong>do not share</strong> any data with third parties and perform no profiling or targeted advertising.</li>
         </ul>
       </section>
@@ -147,23 +146,24 @@
         <p>Приложение «Street Gate» работает полностью офлайн, <strong>не имеет доступа в Интернет</strong> и <strong>не собирает, не хранит и не передаёт</strong> персональные данные.</p>
         <p>Приложение предназначено для работы с <strong>контроллером на базе ESP32</strong>. Ссылка на прошивку (скетч) контроллера предоставляется прямо в приложении. При переходе по ссылке она открывается в вашем браузере; мы не управляем этим сайтом и не собираем на нём никаких данных.</p>
         <p>Интерфейс доступен на <strong>английском</strong>, <strong>русском</strong> и <strong>турецком</strong> языках.</p>
+        <p>Приложение содержит внешнюю ссылку на сайт <a href="https://nowpayments.io" target="_blank" rel="noopener noreferrer">nowpayments.io</a> для добровольных пожертвований. Все операции и данные при переходе на этот сайт обрабатываются его политикой конфиденциальности.</p>
       </section>
 
       <section id="ru-data">
         <h2>2. Сбор и использование данных</h2>
         <ul>
-          <li>Мы <strong>не собираем</strong> персональные данные (ФИО, e‑mail, телефоны, идентификаторы и т. п.).</li>
-          <li>Мы <strong>не используем</strong> аналитику, трекинг, рекламные идентификаторы, куки и сторонние краш‑репорты.</li>
+          <li>Мы <strong>не собираем</strong> персональные данные (ФИО, e-mail, телефоны, идентификаторы и т. п.).</li>
+          <li>Мы <strong>не используем</strong> аналитику, трекинг, рекламные идентификаторы, куки и сторонние краш-репорты.</li>
           <li>Мы <strong>не передаём</strong> данные третьим лицам и не выполняем профилирование или таргетированную рекламу.</li>
         </ul>
       </section>
 
       <section id="ru-permissions">
         <h2>3. Разрешения устройства</h2>
-        <p>Приложение запрашивает только те разрешения, которые необходимы для офлайн‑работы:</p>
+        <p>Приложение запрашивает только те разрешения, которые необходимы для офлайн-работы:</p>
         <ul>
-          <li><strong>Bluetooth / Nearby devices</strong> (Android 12+): для подключения к близлежащим устройствам (ESP32‑контроллер).</li>
-          <li><strong>Location</strong> (на некоторых версиях Android): может требоваться системой для обнаружения Bluetooth‑устройств. Приложение <strong>не собирает, не сохраняет и не передаёт</strong> данные о вашей геолокации.</li>
+          <li><strong>Bluetooth / Nearby devices</strong> (Android 12+): для подключения к близлежащим устройствам (ESP32-контроллер).</li>
+          <li><strong>Location</strong> (на некоторых версиях Android): может требоваться системой для обнаружения Bluetooth-устройств. Приложение <strong>не собирает, не сохраняет и не передаёт</strong> данные о вашей геолокации.</li>
         </ul>
         <p>Все разрешения используются <strong>локально</strong>, а любые данные, возникающие при работе, <strong>не покидают ваше устройство</strong>.</p>
       </section>
@@ -197,7 +197,7 @@
         <h1>Gizlilik Politikası</h1>
         <p class="meta"><strong>Uygulama:</strong> Street Gate<br>
         <strong>Geliştirici:</strong> Иванов Владислав Игоревич<br>
-        <strong>İletişim e‑posta:</strong> <a href="mailto:strikevld@mail.ru">strikevld@mail.ru</a><br>
+        <strong>İletişim e-posta:</strong> <a href="mailto:strikevld@mail.ru">strikevld@mail.ru</a><br>
         <strong>Yürürlük tarihi:</strong> 28 Eylül 2025</p>
       </header>
 
@@ -216,12 +216,13 @@
         <p>“Street Gate” uygulaması tamamen çevrimdışı çalışır, <strong>İnternet erişimi yoktur</strong> ve <strong>hiçbir kişisel veriyi toplamaz, saklamaz veya paylaşmaz</strong>.</p>
         <p>Uygulama, <strong>ESP32 tabanlı bir kontrolör</strong> ile çalışmak üzere tasarlanmıştır. Kontrolörün ürün yazılımı (sketch) bağlantısı doğrudan uygulama içinde sağlanır. Bu bağlantıyı açtığınızda, cihazınızın web tarayıcısı kullanılır; ilgili web sitesi üzerinde herhangi bir kontrolümüz veya veri toplama faaliyetimiz yoktur.</p>
         <p>Uygulama arayüzü <strong>İngilizce</strong>, <strong>Rusça</strong> ve <strong>Türkçe</strong> olarak sunulur.</p>
+        <p>Uygulama, gönüllü bağışlar için <a href="https://nowpayments.io" target="_blank" rel="noopener noreferrer">nowpayments.io</a> sitesine harici bir bağlantı içerir. Bu siteye gittiğinizde tüm işlemler ve veriler ilgili sitenin gizlilik politikası kapsamında işlenir.</p>
       </section>
 
       <section id="tr-data">
         <h2>2. Veri Toplama ve Kullanım</h2>
         <ul>
-          <li><strong>Hiçbir kişisel veri</strong> (isim, e‑posta, telefon numarası, tanımlayıcı vb.) toplamayız.</li>
+          <li><strong>Hiçbir kişisel veri</strong> (isim, e-posta, telefon numarası, tanımlayıcı vb.) toplamayız.</li>
           <li>Analitik, takip, reklam kimlikleri, çerezler veya üçüncü taraf çökme raporlaması <strong>kullanmayız</strong>.</li>
           <li>Verileri üçüncü taraflarla <strong>paylaşmayız</strong>; profil oluşturma veya hedefli reklam yapmayız.</li>
         </ul>
@@ -267,16 +268,12 @@
 
   <script>
     (function(){
-      const sections = {
-        en: document.getElementById('lang-en'),
-        ru: document.getElementById('lang-ru'),
-        tr: document.getElementById('lang-tr')
-      };
-      const buttons = {
-        en: document.getElementById('btn-en'),
-        ru: document.getElementById('btn-ru'),
-        tr: document.getElementById('btn-tr')
-      };
+      const sections = { en: document.getElementById('lang-en'),
+                         ru: document.getElementById('lang-ru'),
+                         tr: document.getElementById('lang-tr') };
+      const buttons = { en: document.getElementById('btn-en'),
+                        ru: document.getElementById('btn-ru'),
+                        tr: document.getElementById('btn-tr') };
       const all = ['en','ru','tr'];
 
       function activate(lang){
